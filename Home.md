@@ -1,0 +1,1 @@
+Avtomatizirana analiza ekg signala.
